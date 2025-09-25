@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "env": {
+    "PIXVERSE_API_KEY": "@pixverse_api_key",
+    "PIXVERSE_API_BASE_URL": "https://app-api.pixverse.ai",
+    "NEXT_PUBLIC_APP_NAME": "Pixverse Video Generator"
+  },
+  "functions": {
+    "src/app/api/**/*.ts": {
+      "maxDuration": 30
+    }
+  }
+}
